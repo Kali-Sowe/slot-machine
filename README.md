@@ -33,7 +33,7 @@ slot-machine/
 
 ## 🌐 Live Demo
 
- https://Frank21kal.github.io/slot-machine/
+ https://Kali-Sowe.github.io/slot-machine/
 
 ---
 
